@@ -1,7 +1,5 @@
 # Genes or donors? Auxiliary supervision and compact gene selection in single-cell transcriptomics
 
-**Independent Research in Computational Biology**
-
 How does an auxiliary learning objective change the genes selected by a sparse model? This project investigates how donor-identity supervision affects compact gene-panel selection in single-cell transcriptomics.
 
 The initial exploratory study found substantially different panels despite similar observed donor-held-out classification performance. A completed, pre-specified follow-up (ED-01) examines whether gene-selection changes recur across donor-disjoint training sets. Neither study has undergone peer review.
