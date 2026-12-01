@@ -143,4 +143,4 @@ prose: [CC BY 4.0](LICENSE-CONTENT.md). No third-party expression data are redis
 
 ## AI assistance
 
-Generative AI tools were used as technical aids under the author's supervision: Claude was used to verify computational scripts and outputs after initial analysis, and ChatGPT assisted with manuscript refinement. All scientific decisions, interpretations, and conclusions remain solely those of the author.
+Generative AI tools were used as technical aids under the author's supervision: Claude was used to verify computational scripts and outputs after initial analysis, and ChatGPT assisted with preparing the release package. All scientific decisions, interpretations, and conclusions remain solely those of the author.
