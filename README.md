@@ -4,7 +4,7 @@ How does an auxiliary learning objective change the genes selected by a sparse m
 
 The initial exploratory study found substantially different panels despite similar observed donor-held-out classification performance. A completed, pre-specified follow-up (ED-01) examines whether gene-selection changes recur across donor-disjoint training sets. Neither study has undergone peer review.
 
-**Research author:** Paola Aguirre · **Code:** MIT · **Report, figures and results:** CC BY 4.0
+**Research author:** Paola Aguirre
 
 ## ED-01 — How auxiliary supervision reshapes gene selection
 
@@ -143,4 +143,4 @@ prose: [CC BY 4.0](LICENSE-CONTENT.md). No third-party expression data are redis
 
 ## AI assistance
 
-AI tools assisted with the project and manuscript preparation. Claude conducted separate computational audits after the results were obtained, and ChatGPT assisted with manuscript review. The author retains full responsibility for the scientific content and conclusions.
+Generative AI tools were used as technical aids under the author's supervision: Claude was used to verify computational scripts and outputs after initial analysis, and ChatGPT assisted with manuscript refinement. All scientific decisions, interpretations, and conclusions remain solely those of the author.
